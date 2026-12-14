@@ -1,0 +1,40 @@
+name: Test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Typecheck
+        run: npx -y -p typescript@5 tsc --noEmit -p tsconfig.json
+
+      # Starts BDS in Docker (itzg/minecraft-bedrock-server), downloads the server on the first start and runs the
+      # GameTests. Exit code 1: tests failed, 2: tests couldn't run.
+      - name: GameTests
+        run: npx bah test
+
+      - name: Server log
+        if: failure()
+        run: docker ps -a --format '{{.Names}}' | grep '^bah-' | xargs -r -n1 docker logs --tail 300
+
+      - name: Release build
+        run: npx bah build --no-deploy
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xbox-broadcast
+          path: build/artifacts/
