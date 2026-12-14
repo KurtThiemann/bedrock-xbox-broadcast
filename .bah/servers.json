@@ -1,0 +1,23 @@
+{
+  "servers": {
+    "test": {
+      "id": "dc287889fd2d",
+      "version": "latest",
+      "port": 19132,
+      "udpPorts": {
+        "start": 19133,
+        "end": 19133
+      },
+      "experiments": [],
+      "variables": {
+        "remote-address": "127.0.0.1",
+        "remote-port": "19132"
+      },
+      "properties": {},
+      "reload": {
+        "mode": "none"
+      },
+      "test": true
+    }
+  }
+}

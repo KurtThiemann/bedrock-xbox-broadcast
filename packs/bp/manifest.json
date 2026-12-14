@@ -1,0 +1,56 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "xbox-broadcast-bp",
+    "description": "",
+    "uuid": "6a0c557b-ee44-4ac4-a441-8bfad1bce9fe",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "f1f8b966-8d8c-46f8-b3bb-0a9197ae8da4",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Behavior data"
+    },
+    {
+      "type": "script",
+      "uuid": "acae1133-7d7a-4f6d-8e66-2e6da5cd376a",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Scripts",
+      "language": "javascript",
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "module_name": "@minecraft/server-net",
+      "version": "1.0.0-beta"
+    },
+    {
+      "module_name": "@minecraft/server-admin",
+      "version": "1.0.0-beta"
+    }
+  ]
+}

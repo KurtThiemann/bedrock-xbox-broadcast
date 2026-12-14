@@ -1,0 +1,13 @@
+{
+  "name": "xbox-broadcast",
+  "packs": [
+    {
+      "name": "bp",
+      "type": "behavior",
+      "path": "packs/bp",
+      "scripts": {
+        "entry": "scripts/main.ts"
+      }
+    }
+  ]
+}

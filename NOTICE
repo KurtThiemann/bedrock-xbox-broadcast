@@ -1,0 +1,13 @@
+xbox-broadcast
+Copyright (C) 2026 Kurt Thiemann
+
+Contains code ported and adapted from MCXboxBroadcast/Broadcaster
+(https://github.com/MCXboxBroadcast/Broadcaster, commit 985f446, 2026-12-08),
+Copyright (C) rtm516 and MCXboxBroadcast contributors.
+Ported from Java to TypeScript and adapted for the Bedrock Dedicated Server
+script API, December 2026.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License version 3 as published by the Free
+Software Foundation. It is distributed WITHOUT ANY WARRANTY; see LICENSE for
+the full license text.
